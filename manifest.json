@@ -9,7 +9,7 @@
         "fabric 1.21.1"
       ],
       "author": "chatgptXD",
-      "icon": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/icon.png",
+      "icon": "https://raw.githubusercontent.com/meliodas646/wolfstudio-mods/main/icono.png",
       "banner": "https://raw.githubusercontent.com/meliodas646/wolfstudio-mods/main/fondito.png",
       "mc": "1.21.1",
       "loader": "fabric",
