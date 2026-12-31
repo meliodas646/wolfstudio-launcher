@@ -1,181 +1,146 @@
 {
   "instances": [
     {
-      "id": "forge-1201",
-      "name": "Wolfstudio Forge 1.20.1",
-      "description": "Pack de mods Forge.",
+      "id": "fabric-1.21.1",
+      "name": "cobblemon",
+      "description": "Pack de cobblemon",
       "details": [
-        "WolfSafio",
-        "Launcher creado para WolfStudio"
+        "cobblemon",
+        "fabric 1.21.1"
       ],
-      "author": "meliodas646",
-      "icon": "https://raw.githubusercontent.com/meliodas646/wolfstudio-mods/main/logo.png",
-      "banner": "https://raw.githubusercontent.com/meliodas646/wolfstudio-mods/main/banner.png",
-      "mc": "1.20.1",
-      "loader": "forge",
-      "loaderVersion": "47.4.0",
+      "author": "chatgptXD",
+      "icon": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/icon.png",
+      "banner": "https://raw.githubusercontent.com/meliodas646/wolfstudio-mods/main/fondo.png",
+      "mc": "1.21.1",
+      "loader": "fabric",
+      "loaderVersion": "0.20.1",
       "ram": 6144,
       "version": 1,
       "files": [
         {
-          "path": "mods/architectury-9.2.14-forge.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/architectury-9.2.14-forge.jar",
-          "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
+          "path": "mods/accessories-fabric-1.1.0-beta.54-1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/accessories-fabric-1.1.0-beta.54-1.21.1.jar",
+          "sha1": "e1165f3d5b31d4296f932ec1bc428f2a832c5def"
         },
         {
-          "path": "mods/cloth-config-11.1.136-forge.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/cloth-config-11.1.136-forge.jar",
-          "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f"
+          "path": "mods/architectury-13.0.12-fabric.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/architectury-13.0.12-fabric.jar",
+          "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278"
         },
         {
-          "path": "mods/CMDCam_FORGE_v2.2.0_mc1.20.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/CMDCam_FORGE_v2.2.0_mc1.20.1.jar",
-          "sha1": "77efad128734603800f65fe4c21c8958d74aff2a"
+          "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/athena-fabric-1.21.1-4.0.6.jar",
+          "sha1": "92534d85cad33ab1fee598068443c685f4bb06e0"
         },
         {
-          "path": "mods/create-1.20.1-6.0.8.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/create-1.20.1-6.0.8.jar",
-          "sha1": "b13d912b9247a38d66d11598c121442585a1c1e9"
+          "path": "mods/chipped-fabric-1.21.1-4.0.2.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/chipped-fabric-1.21.1-4.0.2.jar",
+          "sha1": "add18f65d7b131e05313cd98069cb71adac3483c"
         },
         {
-          "path": "mods/CreativeCore_FORGE_v2.12.37_mc1.20.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/CreativeCore_FORGE_v2.12.37_mc1.20.1.jar",
-          "sha1": "63266ada26623903a508b6bdd5486f2b9a33c054"
+          "path": "mods/CobbleDollars-fabric-2.0.0-Beta-6.1-1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/CobbleDollars-fabric-2.0.0-Beta-6.1-1.21.1.jar",
+          "sha1": "a3f33a9d51be927c47fe72e12de6789e8bab98f2"
         },
         {
-          "path": "mods/CustomPlayerModels-1.20-0.6.25a.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/CustomPlayerModels-1.20-0.6.25a.jar",
-          "sha1": "fc4f720cb0233ed08cbd6055865423189d757d37"
+          "path": "mods/CobbleFurnies-Fabric-1.21.1-1.2.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/CobbleFurnies-Fabric-1.21.1-1.2.1.jar",
+          "sha1": "b3d6470464f66b791dc0f750609b862166c8ea50"
         },
         {
-          "path": "mods/dedsafio-1_0_0.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/dedsafio-1_0_0.jar",
-          "sha1": "81e0c4083704deaa83251b25788fcac14a24b641ff5c5a586712bc8ad4a68985"
+          "path": "mods/cobblemon-additions-5.0.0-RC4.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/cobblemon-additions-5.0.0-RC4.jar",
+          "sha1": "3de793d998985b52ae2b27ee733eba4f8c405c7a"
         },
         {
-          "path": "mods/dedsafio3-0.0.9-forge-1.20.1-1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/dedsafio3-0.0.9-forge-1.20.1-1.jar",
-          "sha1": "22a4b7020f7c34d13d4649239f5831df6c6b033b"
+          "path": "mods/Cobblemon-fabric-1.8.4-1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/Cobblemon-fabric-1.8.4-1.21.1.jar",
+          "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df"
         },
         {
-          "path": "mods/fancymenu_forge_3.9.14_MC_1.20.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/fancymenu_forge_3.9.14_MC_1.20.1.jar",
-          "sha1": "8916c8f2f12a986365148661fb59650950913b32"
+          "path": "mods/cobblemon-ride-plus-fabric-1.5.0.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/cobblemon-ride-plus-fabric-1.5.0.jar",
+          "sha1": "a4d82257f5f2f666d211cc691babd49f8953453d"
         },
         {
-          "path": "mods/geckolib-forge-1.20.1-4.8.3.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/geckolib-forge-1.20.1-4.8.3.jar",
-          "sha1": "5428765c6c2e2135da6ee01f2f0478fa0db6aee7"
+          "path": "mods/fabric-api-0.116.19-1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/fabric-api-0.116.19-1.21.1.jar",
+          "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf"
         },
         {
-          "path": "mods/gulag-1.0.0.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/gulag-1.0.0.jar",
-          "sha1": "1e006205e00b93cb757d8dd78c0eedc19ebc07fb"
+          "path": "mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
+          "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
         },
         {
-          "path": "mods/incontrol-1.20-9.4.6.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/incontrol-1.20-9.4.6.jar",
-          "sha1": "0d324b97af98938f28f58f696e0b992c42eb8f31"
+          "path": "mods/ferritecore-7.0.3-fabric.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/ferritecore-7.0.3-fabric.jar",
+          "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad"
         },
         {
-          "path": "mods/jei-1.20.1-forge-15.20.0.130.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/jei-1.20.1-forge-15.20.0.130.jar",
-          "sha1": "1c51bf6df51ffbb1c5efe23780a7a3d053421f34"
+          "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+          "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee"
         },
         {
-          "path": "mods/journeymap-1.20.1-5.10.3-forge.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/journeymap-1.20.1-5.10.3-forge.jar",
-          "sha1": "d0bbe7c23049892b154b6417904dd027fb53a37a"
+          "path": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/jei-1.21.1-fabric-19.76.1.484.jar",
+          "sha1": "657edddc98fa3e387426548d0079aec60a803dbf"
         },
         {
-          "path": "mods/KeepTheResourcePack-1.20.1-1.0.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/KeepTheResourcePack-1.20.1-1.0.jar",
-          "sha1": "1e8a5c9146fe6b95169c9d83fae1305ea5a62b14"
+          "path": "mods/journeymap-fabric-1.21.1-6.0.12.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/journeymap-fabric-1.21.1-6.0.12.jar",
+          "sha1": "7eebb5e52e0985e5e40c7d315dbb14a69c4dd9d7"
         },
         {
-          "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-          "sha1": "2019d821bed9071daabed43979433a5473ceee49"
+          "path": "mods/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar",
+          "sha1": "e3bd0302cd39161c4f963025142eefaba94d0565"
         },
         {
-          "path": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-          "sha1": "e0942d396a70c09038e6c2e5e1da6505178249b8"
+          "path": "mods/lithium-fabric-0.15.4-mc1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/lithium-fabric-0.15.4-mc1.21.1.jar",
+          "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63"
         },
         {
-          "path": "mods/modminds-1.0.6-forge-1.20.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/modminds-1.0.6-forge-1.20.1.jar",
-          "sha1": "54846e26029f6bddaecd26a224d9f7f2ec43a124"
+          "path": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/lithostitched-1.8.1-fabric-21.1.jar",
+          "sha1": "f295e89ad7f18a2ba20da2deb33efabfbe63ed43"
         },
         {
-          "path": "mods/more_owleaf-1.3.6.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/more_owleaf-1.3.6.jar",
-          "sha1": "9f4fd393da91fa6e8862302d4dc618d1b307e39f"
+          "path": "mods/mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar",
+          "sha1": "2ee181051c1a7ac5bbb8d9ffabdf283631669d01"
         },
         {
-          "path": "mods/Pehkui-3.8.2-1.20.1-forge.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/Pehkui-3.8.2-1.20.1-forge.jar",
-          "sha1": "4bc816efdd8e5e2a97423313674401351710e403"
+          "path": "mods/mezz_config-1.21.1-fabric-0.7.6.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/mezz_config-1.21.1-fabric-0.7.6.jar",
+          "sha1": "3e07ce752e802e66b4caf052cce88e676573851f"
         },
         {
-          "path": "mods/plasmovoice-forge-1.20.1-2.1.9.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/plasmovoice-forge-1.20.1-2.1.9.jar",
-          "sha1": "f8196a73c14410fe8a03758639397bc2cd3509e3"
+          "path": "mods/owo-lib-0.12.15.4-1.21.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/owo-lib-0.12.15.4-1.21.jar",
+          "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d"
         },
         {
-          "path": "mods/worldedit-mod-7.2.15.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/worldedit-mod-7.2.15.jar",
-          "sha1": "9c52765ca56f917ef8cbafc20e9a4f45c346508f"
+          "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+          "sha1": "3514532fea28e2e1160894428302eb1000af8459"
         },
         {
-          "path": "config/fancymenu/assets/imagen_animada_v2.gif",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/assets/imagen_animada_v2.gif",
-          "sha1": "01c0aa5a98233c985e16db81c893117430cfdfa5"
+          "path": "mods/rctmod-fabric-1.21.1-0.19.3-beta.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/rctmod-fabric-1.21.1-0.19.3-beta.jar",
+          "sha1": "dd4225e20a6f584aceb2c1fe5a71b2f30c7d61b4"
         },
         {
-          "path": "config/fancymenu/assets/logoo.png",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/assets/logoo.png",
-          "sha1": "cd88d0533881f5b830bbebf6fe08ac927ae175b5"
+          "path": "mods/resourcefullib-fabric-1.21-3.0.12.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/resourcefullib-fabric-1.21-3.0.12.jar",
+          "sha1": "cb67e1302b5116953f45556cc61dbcf40d986ecd"
         },
         {
-          "path": "config/fancymenu/assets/theme.ogg",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/assets/theme.ogg",
-          "sha1": "54954f8332303c12a8bf161df15fd1be71ce7754"
-        },
-        {
-          "path": "config/fancymenu/customizablemenus.txt",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/customizablemenus.txt",
-          "sha1": "6c7578d57aadc66e1e344544f4705a21747e4e9d"
-        },
-        {
-          "path": "config/fancymenu/customization/join_multiplayer_screen_layout.txt",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/customization/join_multiplayer_screen_layout.txt",
-          "sha1": "46ac06f8e5f5dcf18ff51f4ee9cf754c6fde1513"
-        },
-        {
-          "path": "config/fancymenu/customization/options_screen_layout.txt",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/customization/options_screen_layout.txt",
-          "sha1": "4bfb279d75859499abac4fc8381a39c1bac3bdf3"
-        },
-        {
-          "path": "config/fancymenu/customization/skin_customization_screen_layout.txt",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/customization/skin_customization_screen_layout.txt",
-          "sha1": "a53e794ca53a40dfc1e242c372dd76efcdf3db80"
-        },
-        {
-          "path": "config/fancymenu/customization/title_screen_layout.txt",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/customization/title_screen_layout.txt",
-          "sha1": "11252586da7a1b8a2032165be38bb7f6095b7ee6"
-        },
-        {
-          "path": "config/fancymenu/custom_gui_screens.txt",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/custom_gui_screens.txt",
-          "sha1": "50b4602527a4e3cfea6016ec001f3b68ace1d65c"
-        },
-        {
-          "path": "config/fancymenu/options.txt",
-          "url": "https://raw.githubusercontent.com/meliodas646/wolfstudio-launcher/main/fancymenu-config/options.txt",
-          "sha1": "4550ddf4bf6d3930e70e0d2e91f37985cfd7f54b"
+          "path": "mods/sodium-fabric-0.8.15-mc1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/sodium-fabric-0.8.15-mc1.21.1.jar",
+          "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455"
         }
       ]
     }
