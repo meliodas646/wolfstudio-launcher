@@ -18,8 +18,8 @@
       "version": 1,
       "files": [
         {
-          "path": "mods/accessories-fabric-1.1.0-beta.54-1.21.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/accessories-fabric-1.1.0-beta.54-1.21.1.jar",
+          "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
           "sha1": "e1165f3d5b31d4296f932ec1bc428f2a832c5def"
         },
         {
@@ -38,8 +38,8 @@
           "sha1": "add18f65d7b131e05313cd98069cb71adac3483c"
         },
         {
-          "path": "mods/CobbleDollars-fabric-2.0.0-Beta-6.1-1.21.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/CobbleDollars-fabric-2.0.0-Beta-6.1-1.21.1.jar",
+          "path": "mods/CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
           "sha1": "a3f33a9d51be927c47fe72e12de6789e8bab98f2"
         },
         {
@@ -53,8 +53,8 @@
           "sha1": "3de793d998985b52ae2b27ee733eba4f8c405c7a"
         },
         {
-          "path": "mods/Cobblemon-fabric-1.8.4-1.21.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/Cobblemon-fabric-1.8.4-1.21.1.jar",
+          "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
           "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df"
         },
         {
@@ -63,13 +63,13 @@
           "sha1": "a4d82257f5f2f666d211cc691babd49f8953453d"
         },
         {
-          "path": "mods/fabric-api-0.116.19-1.21.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/fabric-api-0.116.19-1.21.1.jar",
+          "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/fabric-api-0.116.19+1.21.1.jar",
           "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf"
         },
         {
-          "path": "mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
+          "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
           "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
         },
         {
@@ -98,8 +98,8 @@
           "sha1": "e3bd0302cd39161c4f963025142eefaba94d0565"
         },
         {
-          "path": "mods/lithium-fabric-0.15.4-mc1.21.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/lithium-fabric-0.15.4-mc1.21.1.jar",
+          "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/lithium-fabric-0.15.4+mc1.21.1.jar",
           "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63"
         },
         {
@@ -108,8 +108,8 @@
           "sha1": "f295e89ad7f18a2ba20da2deb33efabfbe63ed43"
         },
         {
-          "path": "mods/mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar",
+          "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
           "sha1": "2ee181051c1a7ac5bbb8d9ffabdf283631669d01"
         },
         {
@@ -118,8 +118,8 @@
           "sha1": "3e07ce752e802e66b4caf052cce88e676573851f"
         },
         {
-          "path": "mods/owo-lib-0.12.15.4-1.21.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/owo-lib-0.12.15.4-1.21.jar",
+          "path": "mods/owo-lib-0.12.15.4+1.21.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/owo-lib-0.12.15.4+1.21.jar",
           "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d"
         },
         {
@@ -138,8 +138,8 @@
           "sha1": "cb67e1302b5116953f45556cc61dbcf40d986ecd"
         },
         {
-          "path": "mods/sodium-fabric-0.8.15-mc1.21.1.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/sodium-fabric-0.8.15-mc1.21.1.jar",
+          "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/sodium-fabric-0.8.15+mc1.21.1.jar",
           "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455"
         }
       ]
