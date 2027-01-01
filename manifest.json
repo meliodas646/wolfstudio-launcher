@@ -138,19 +138,24 @@
           "sha1": "dd4225e20a6f584aceb2c1fe5a71b2f30c7d61b4"
         },
         {
+          "path": "mods/Radical-Gyms-Structures-RGS.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/Radical-Gyms-Structures-RGS.jar",
+          "sha1": "caa70eef86f84b1c9658d8c438a8b724e8d16a45"
+        },
+        {
           "path": "mods/resourcefullib-fabric-1.21-3.0.12.jar",
           "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/resourcefullib-fabric-1.21-3.0.12.jar",
           "sha1": "cb67e1302b5116953f45556cc61dbcf40d986ecd"
         },
         {
+          "path": "mods/skinrestorer-2.11.1-1.21-fabric.jar",
+          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/skinrestorer-2.11.1-1.21-fabric.jar",
+          "sha1": "36ca853bf92b71f6ba950af1749a2944711b9e72"
+        },
+        {
           "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
           "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/sodium-fabric-0.8.15+mc1.21.1.jar",
           "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455"
-        },
-        {
-          "path": "mods/SkinShuffle-2.9.1+1.21.jar",
-          "url": "https://github.com/meliodas646/wolfstudio-mods/releases/download/mods/SkinShuffle-2.9.1+1.21.jar",
-          "sha1": "850c8d617c7a8a69148a2a44aff7f8a16c0c2a9f"
         },
         {
           "path": "mods/sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
